@@ -1,24 +1,19 @@
-# Your Name: Portfolio
+# Lela Schneiderman: Portfolio
 
-My personal portfolio: projects I've worked on, skills, and how to reach me.
+NYU Applied Psychology and Global Public Health ('27), working toward a role in health tech strategy, operations or customer success.
 
-🔗 **Live site:** https://your-username.github.io/portfolio
+🔗 **Live site:** https://lfs6260-tech.github.io/lela-portfolio
 
-## What's here
+## Selected work
 
-| File / folder | What it is |
-|---|---|
-| `index.html` | The portfolio website (one page) |
-| `style.css` | Colors, fonts and layout |
-| `projects/` | A longer write-up for each project |
-| `assets/` | Images, screenshots and your résumé PDF |
-
-## Projects
-
-- **[Project One](projects/project-one.md)**: one-line description
-- **Project Two**: one-line description
-- **Project Three**: one-line description
+- **CareMobi**: found where users dropped off an AI nutrition tool and helped rank product fixes (+30% engagement, +40% user base)
+- **120/80 Group**: led a company-wide AI rollout (100% adoption in 3 months, 8 hours a week saved)
+- **MTN Biometrics**: led the relaunch of a patient monitoring company's website (+50% engagement)
+- **BRIA**: monthly AI-assisted competitive research for a women's virtual mental health platform
+- **NYC Department of Health**: mental health policy and stakeholder landscape work
+- **Trooh Media**: redesigned reporting and field scheduling (+75% faster reporting)
+- **NYU Global Public Health**: expanded telemedicine access in rural New York (3,000+ residents)
 
 ## Contact
 
-[you@example.com](mailto:you@example.com) · [LinkedIn](https://www.linkedin.com/in/your-handle)
+[lfs6260@nyu.edu](mailto:lfs6260@nyu.edu)
