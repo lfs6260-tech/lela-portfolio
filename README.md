@@ -12,7 +12,7 @@ NYU Applied Psychology and Global Public Health ('27), working toward a role in 
 - **BRIA**: monthly AI-assisted competitive research for a women's virtual mental health platform
 - **NYC Department of Health**: mental health policy and stakeholder landscape work
 - **Trooh Media**: redesigned reporting and field scheduling (+75% faster reporting)
-- **NYU Global Public Health**: expanded telemedicine access in rural New York (3,000+ residents)
+- **NYU Applied Global Public Health Initiative**: expanded telemedicine access in rural New York (3,000+ residents)
 
 ## Contact
 
