@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Name | Portfolio</title>
+  <meta name="description" content="Portfolio of Your Name: projects, skills and experience.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a href="#top" class="logo">YN</a>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- ========== HERO ========== -->
+    <section class="hero">
+      <p class="eyebrow">Hi, I'm</p>
+      <h1>Your Name</h1>
+      <p class="tagline">Your Role / Field, e.g. "Software developer" or "Marketing analyst"</p>
+      <p class="intro">
+        One or two sentences about what you do and what kind of role you're looking for.
+      </p>
+      <div class="buttons">
+        <a class="btn primary" href="#projects">See my work</a>
+        <a class="btn" href="assets/resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section id="about">
+      <h2>About</h2>
+      <p>
+        A short paragraph about your background: school or training, where you've worked,
+        what you enjoy working on, and what you're aiming for next.
+      </p>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <!-- Copy one <article class="card"> block per project. -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid">
+
+        <article class="card">
+          <h3>Project One</h3>
+          <p class="meta">2026 · Personal project</p>
+          <p>What it is, the problem it solves, and what you did. Mention a result if you have one.</p>
+          <ul class="tags"><li>Tool</li><li>Skill</li><li>Skill</li></ul>
+          <div class="links">
+            <a href="projects/project-one.md">Write-up</a>
+            <a href="#">Live demo</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Project Two</h3>
+          <p class="meta">2025 · Class / work / freelance</p>
+          <p>What it is, the problem it solves, and what you did. Mention a result if you have one.</p>
+          <ul class="tags"><li>Tool</li><li>Skill</li></ul>
+          <div class="links">
+            <a href="#">Write-up</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Project Three</h3>
+          <p class="meta">2025 · Personal project</p>
+          <p>What it is, the problem it solves, and what you did. Mention a result if you have one.</p>
+          <ul class="tags"><li>Tool</li><li>Skill</li></ul>
+          <div class="links">
+            <a href="#">Write-up</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div>
+          <h3>Core</h3>
+          <ul class="tags"><li>Skill</li><li>Skill</li><li>Skill</li></ul>
+        </div>
+        <div>
+          <h3>Tools</h3>
+          <ul class="tags"><li>Tool</li><li>Tool</li><li>Tool</li></ul>
+        </div>
+        <div>
+          <h3>Also</h3>
+          <ul class="tags"><li>Skill</li><li>Skill</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>I'm open to new opportunities. The best way to reach me is by email.</p>
+      <ul class="contact">
+        <li><a href="mailto:you@example.com">you@example.com</a></li>
+        <li><a href="https://www.linkedin.com/in/your-handle" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/your-username" target="_blank" rel="noopener">GitHub</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Your Name</p>
+  </footer>
+
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
