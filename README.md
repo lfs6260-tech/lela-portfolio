@@ -16,4 +16,4 @@ NYU Applied Psychology and Global Public Health ('27), working toward a role in 
 
 ## Contact
 
-[lfs6260@nyu.edu](mailto:lfs6260@nyu.edu)
+[lfs6260@nyu.edu](mailto:lfs6260@nyu.edu) · [LinkedIn](https://www.linkedin.com/in/lela-schneiderman-529573207/)
